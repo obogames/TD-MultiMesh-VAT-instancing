@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://d4aa45esrljp1"]
+
+[ext_resource type="Script" uid="uid://yr1op2id0fke" path="res://demo/assets/heraldry/banner.gd" id="1_k40dc"]
+[ext_resource type="Material" uid="uid://sn0cajowf82m" path="res://demo/assets/heraldry/flagmat1.tres" id="1_y3445"]
+[ext_resource type="Material" uid="uid://b3cbhjqoohlqk" path="res://demo/assets/heraldry/flag_pole_mat.tres" id="2_nd8yw"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_ecx2i"]
+subdivide_width = 30
+subdivide_depth = 30
+
+[sub_resource type="BoxMesh" id="BoxMesh_fwhny"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_sdg20"]
+
+[node name="banner" type="Node3D" unique_id=2037384580]
+process_mode = 4
+physics_interpolation_mode = 2
+auto_translate_mode = 2
+script = ExtResource("1_k40dc")
+
+[node name="flag" type="MeshInstance3D" parent="." unique_id=185851184]
+process_mode = 4
+physics_interpolation_mode = 2
+auto_translate_mode = 2
+transform = Transform3D(1, 0, 0, 0, 2.5, 0, 0, 0, 1, 0, 1.5, 0)
+mesh = SubResource("QuadMesh_ecx2i")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("1_y3445")
+
+[node name="Pole2" type="MeshInstance3D" parent="." unique_id=1041838927]
+process_mode = 4
+physics_interpolation_mode = 2
+auto_translate_mode = 2
+transform = Transform3D(0.08, 0, 0, 0, 2.8, 0, 0, 0, 0.08, -0.62, 1.38, 0)
+material_override = ExtResource("2_nd8yw")
+mesh = SubResource("BoxMesh_fwhny")
+skeleton = NodePath("../Pole1")
+
+[node name="Pole1" type="MeshInstance3D" parent="." unique_id=496301466]
+process_mode = 4
+physics_interpolation_mode = 2
+auto_translate_mode = 2
+transform = Transform3D(0.08, 0, 0, 0, 2.8, 0, 0, 0, 0.08, 0.62, 1.38, 0)
+material_override = ExtResource("2_nd8yw")
+mesh = SubResource("BoxMesh_fwhny")
+
+[node name="PoleT" type="MeshInstance3D" parent="." unique_id=648882108]
+process_mode = 4
+physics_interpolation_mode = 2
+auto_translate_mode = 2
+transform = Transform3D(1.6, 0, 0, 0, 0.08, 0, 0, 0, 0.08, 0, 2.76327, 0)
+material_override = ExtResource("2_nd8yw")
+mesh = SubResource("BoxMesh_sdg20")

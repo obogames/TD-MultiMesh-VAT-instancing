@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://sn0cajowf82m"]
+
+[ext_resource type="Shader" uid="uid://b1jni51xa1w0j" path="res://demo/assets/heraldry/flag.gdshader" id="1_2uyik"]
+[ext_resource type="Texture2D" uid="uid://cbfckflip82u8" path="res://demo/assets/heraldry/flags/tree.png" id="2_t33nc"]
+
+[resource]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("1_2uyik")
+shader_parameter/speed = 2.0
+shader_parameter/frequency_y = 5.0
+shader_parameter/frequency_x = 2.5
+shader_parameter/frequency_z = 2.5
+shader_parameter/amplitude_y = 0.1
+shader_parameter/amplitude_x = 0.05
+shader_parameter/amplitude_z = 0.1
+shader_parameter/inclination = -0.04
+shader_parameter/phase = 0.0
+shader_parameter/tex_scale = Vector2(1, 2.5)
+shader_parameter/tex = ExtResource("2_t33nc")

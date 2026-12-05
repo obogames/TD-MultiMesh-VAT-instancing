@@ -1,0 +1,23 @@
+
+1         T-Pose
+2-71      Death 1
+72-110    Death 2
+111-181   Attack 1
+182-242   Attack 2
+243-318   Attack leap
+319-387   Roar
+388-464   Chest Beat
+465-480   Running
+481-513   Walking      
+514-546   Walking Looking Aside
+547-717   Sitting Eating
+718-838   Idle
+839-999   Sitting Idle
+1000-1041 Idle Annoyed
+1042-1062 Idle Annoyed 2
+1064-1083 Idle pushup
+1084-1103 Jump symmetric
+1104-1150 Sitting Fall Asleep
+1150-1209 Sleeping Idle
+1210-1266 Sleeping Awake
+1267-1359 Eating
