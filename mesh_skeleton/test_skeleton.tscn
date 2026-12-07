@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://b6dljhb3lqevm"]
+
+[ext_resource type="PackedScene" uid="uid://bqijj1us0y2b6" path="res://mesh_skeleton/Goblin.tscn" id="1_o2o4j"]
+[ext_resource type="Script" uid="uid://b4wbkuqu4vdap" path="res://statistics.gd" id="1_u6kx8"]
+[ext_resource type="Script" uid="uid://cpwjovn4ylu00" path="res://mesh_skeleton/animate_goblin_start.gd" id="2_yigg5"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_nw6qx"]
+
+[node name="TestScene" type="Node3D" unique_id=1064225936]
+
+[node name="sun" type="DirectionalLight3D" parent="." unique_id=167077019]
+transform = Transform3D(0.9410082, -0.059189137, -0.33316705, 0.33838385, 0.16459846, 0.9265008, 0, -0.98458314, 0.17491716, 0, 2.5563521, 0)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1938986201]
+transform = Transform3D(1, 0, 0, 0, 0.97383404, 0.22726049, 0, -0.22726049, 0.97383404, 2.9802322e-08, 0.71988785, 1.1875763)
+
+[node name="plane" type="MeshInstance3D" parent="." unique_id=1647765519]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+mesh = SubResource("PlaneMesh_nw6qx")
+
+[node name="Goblin" parent="." unique_id=1933825171 instance=ExtResource("1_o2o4j")]
+
+[node name="StartAnimationGoblin" type="Node" parent="." unique_id=1693602640 node_paths=PackedStringArray("goblin")]
+script = ExtResource("2_yigg5")
+goblin = NodePath("../Goblin")
+
+[node name="Control" type="Control" parent="." unique_id=110081287]
+layout_mode = 3
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+
+[node name="Stats" type="Label" parent="Control" unique_id=1175072834]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -176.0
+offset_bottom = 139.0
+grow_horizontal = 0
+text = "Primitives: 7201.0
+Objects: 1598.0
+Draw Calls: 323.0
+FPS: 97.0"
+script = ExtResource("1_u6kx8")

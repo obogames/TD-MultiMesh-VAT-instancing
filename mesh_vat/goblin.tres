@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="VATModel" format=3 uid="uid://d32t16th2wg3d"]
+
+[ext_resource type="ArrayMesh" uid="uid://b3eagb2d6cc8e" path="res://mesh_vat/goblin_mesh.res" id="1_s8dgs"]
+[ext_resource type="Texture2D" uid="uid://bollyxaa1x0qf" path="res://mesh_vat/goblin_normals.res" id="2_g6pva"]
+[ext_resource type="Texture2D" uid="uid://bcpp260u5fw2x" path="res://mesh_vat/goblin_positions.res" id="3_4q0pw"]
+[ext_resource type="Script" uid="uid://dx6aq0md8x37x" path="res://vat/vat_model.gd" id="4_dxomf"]
+
+[resource]
+script = ExtResource("4_dxomf")
+mesh = ExtResource("1_s8dgs")
+positions = ExtResource("3_4q0pw")
+normals = ExtResource("2_g6pva")
+rows_per_frame = 5
+vertex_count = 9624
+animation_names = PackedStringArray("Attack", "Dead", "Walk", "Idle")
+animation_starts = PackedInt32Array(0, 34, 112, 153)
+animation_frame_counts = PackedInt32Array(34, 78, 41, 85)
+animation_loops = Array[bool]([true, false, true, true])

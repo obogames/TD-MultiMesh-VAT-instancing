@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://quq0btxvqw6u"]
+
+[ext_resource type="Script" uid="uid://15axrd32a0tb" path="res://tools/vat_bake_tool.gd" id="1_tool"]
+[ext_resource type="Script" uid="uid://4kwp2ii62leo" path="res://tools/vat_bake_clip.gd" id="2_clip"]
+[ext_resource type="PackedScene" uid="uid://bqijj1us0y2b6" path="res://mesh_skeleton/Goblin.tscn" id="3_goblin"]
+
+[sub_resource type="Resource" id="Resource_attack"]
+resource_name = "Attack"
+script = ExtResource("2_clip")
+animation = "Attack/mixamo_com"
+clip_name = "Attack"
+
+[sub_resource type="Resource" id="Resource_dead"]
+resource_name = "Dead"
+script = ExtResource("2_clip")
+animation = "Dead/mixamo_com"
+clip_name = "Dead"
+loop = false
+
+[sub_resource type="Resource" id="Resource_walk"]
+resource_name = "Walk"
+script = ExtResource("2_clip")
+animation = "Walking/mixamo_com"
+clip_name = "Walk"
+
+[sub_resource type="Resource" id="Resource_idle"]
+resource_name = "Idle"
+script = ExtResource("2_clip")
+animation = "idle/mixamo_com"
+clip_name = "Idle"
+
+[node name="VATBake" type="Node" unique_id=1993708569]
+
+[node name="BakeGoblin" type="Node" parent="." unique_id=713358165]
+script = ExtResource("1_tool")
+source_scene = ExtResource("3_goblin")
+output_dir = "res://mesh_vat"
+output_name = "goblin"
+clips = Array[ExtResource("2_clip")]([SubResource("Resource_attack"), SubResource("Resource_dead"), SubResource("Resource_walk"), SubResource("Resource_idle")])
+last_bake = "res://mesh_vat/goblin.tres  (1718 ms, 2026-12-07 23:21:34)
+9624 vertices, texture 2048x1190, 238 frames at 30 fps
+  0 Attack: frames 0-33, 1.10s, loop
+  1 Dead: frames 34-111, 2.57s
+  2 Walk: frames 112-152, 1.33s, loop
+  3 Idle: frames 153-237, 2.80s, loop"

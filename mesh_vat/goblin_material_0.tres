@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bw0oanxn40u7e"]
+
+[ext_resource type="Shader" uid="uid://bj8sybmeeohca" path="res://vat/vat.gdshader" id="1_1p562"]
+[ext_resource type="Texture2D" uid="uid://d0fg5vrlw2421" path="res://mesh_skeleton/Goblino.jpeg" id="2_8kotq"]
+[ext_resource type="Texture2D" uid="uid://bollyxaa1x0qf" path="res://mesh_vat/goblin_normals.res" id="3_qun5t"]
+[ext_resource type="Texture2D" uid="uid://bcpp260u5fw2x" path="res://mesh_vat/goblin_positions.res" id="4_x2m5u"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_1p562")
+shader_parameter/vat_positions = ExtResource("4_x2m5u")
+shader_parameter/vat_normals = ExtResource("3_qun5t")
+shader_parameter/vat_fps = 30.0
+shader_parameter/vat_rows_per_frame = 5
+shader_parameter/vat_clock = -1.0
+shader_parameter/vat_one_shot_window = 60.0
+shader_parameter/albedo_texture = ExtResource("2_8kotq")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/roughness = 1.0
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5

@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://bqijj1us0y2b6"]
+
+[ext_resource type="PackedScene" uid="uid://dhj0grquoqqkj" path="res://mesh_skeleton/Mesh.fbx" id="1_jlwsc"]
+[ext_resource type="Material" uid="uid://qn24pp0o0ohj" path="res://mesh_skeleton/goblin_mat.tres" id="2_0mcei"]
+[ext_resource type="AnimationLibrary" uid="uid://i3lo6uasoyuu" path="res://mesh_skeleton/Attack.fbx" id="3_s2rs4"]
+[ext_resource type="AnimationLibrary" uid="uid://djjn6dbc5etmc" path="res://mesh_skeleton/Dead.fbx" id="4_cbji3"]
+[ext_resource type="AnimationLibrary" uid="uid://c3yt4757j4a71" path="res://mesh_skeleton/Walking.fbx" id="5_es1qa"]
+[ext_resource type="AnimationLibrary" uid="uid://bxbkgkvwpu35" path="res://mesh_skeleton/idle.fbx" id="6_h6e6v"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jlss8"]
+radius = 0.31835938
+height = 1.2200869
+
+[node name="Goblin" type="CharacterBody3D" unique_id=1933825171]
+transform = Transform3D(-1.2348577, 0, -0.018753087, 0, 1.235, 0, 0.018753087, 0, -1.2348577, 0, 0, 0)
+
+[node name="Mesh" parent="." unique_id=1639482805 instance=ExtResource("1_jlwsc")]
+transform = Transform3D(-76.61, 0, -6.697459e-06, 0, 76.61, 0, 6.697459e-06, 0, -76.61, -3.7248609e-09, -2.9802322e-08, -5.6567123e-11)
+
+[node name="Skeleton3D" parent="Mesh" index="0" unique_id=691273548]
+bones/0/position = Vector3(6.6211214e-10, 0.004393791, 3.3669436e-05)
+bones/1/rotation = Quaternion(0.048225176, 0.03196218, -0.025880873, 0.9979895)
+bones/2/rotation = Quaternion(0.010800763, 0.011537188, 0.020786822, 0.999659)
+bones/3/rotation = Quaternion(0.0019295979, 0.011025562, 0.009529195, 0.99989206)
+bones/4/rotation = Quaternion(-0.0017304057, 0.085308544, -0.013699144, 0.996259)
+bones/5/rotation = Quaternion(-0.04057154, 0.20343806, -0.04920563, 0.9770086)
+bones/7/rotation = Quaternion(-0.5549454, -0.43623844, 0.5626739, -0.4302671)
+bones/8/rotation = Quaternion(-0.12558061, 0.00486644, 0.006345013, 0.99205124)
+bones/9/rotation = Quaternion(4.3931055e-07, -0.00087516604, 2.9219336e-07, 0.99999964)
+bones/10/rotation = Quaternion(-0.006881466, -0.005913418, -0.07384258, 0.9972286)
+bones/11/rotation = Quaternion(0.19666772, 0.16316053, 0.27831078, 0.92587453)
+bones/12/rotation = Quaternion(0.0007616357, -0.008124159, 0.02180539, 0.999729)
+bones/13/rotation = Quaternion(8.6499385e-05, 0.0011892318, 0.14344157, 0.9896582)
+bones/15/rotation = Quaternion(0.007302252, 0.00019308782, 0.08257173, 0.9965584)
+bones/16/rotation = Quaternion(3.613532e-06, 0.0006949613, -0.011971168, 0.9999282)
+bones/17/rotation = Quaternion(1.0408461e-05, -0.0008641811, -0.0058741467, 0.9999824)
+bones/19/rotation = Quaternion(0.0072950586, 0.00030092208, 0.08164035, 0.99663514)
+bones/20/rotation = Quaternion(4.775822e-06, 0.0007432961, -0.0094332, 0.99995524)
+bones/21/rotation = Quaternion(1.13770375e-05, -0.0010293947, -0.007685826, 0.99997)
+bones/23/rotation = Quaternion(0.008020818, -0.009729546, 0.0754216, 0.99707204)
+bones/24/rotation = Quaternion(-1.7881393e-07, -2.5859626e-06, -0.0034366848, 0.99999416)
+bones/25/rotation = Quaternion(-8.195639e-08, 9.1281494e-05, 0.0017359431, 0.9999985)
+bones/27/rotation = Quaternion(0.008425449, -0.015411338, 0.07573038, 0.9969737)
+bones/28/rotation = Quaternion(2.682209e-07, 0.0001884539, -0.002057557, 0.9999979)
+bones/29/rotation = Quaternion(1.2293458e-07, -1.4867453e-08, -5.960464e-08, 1)
+bones/31/rotation = Quaternion(0.55830044, -0.43358326, 0.5595935, 0.43262142)
+bones/32/rotation = Quaternion(-0.12582068, -0.007115457, -0.00024608616, 0.99202746)
+bones/33/rotation = Quaternion(2.514436e-07, 0.0011090774, -9.9129466e-08, 0.9999994)
+bones/34/rotation = Quaternion(0.0032002795, -0.0062118233, 0.07245002, 0.9973476)
+bones/35/rotation = Quaternion(0.18915096, -0.13752373, -0.25767612, 0.9375032)
+bones/36/rotation = Quaternion(0.0032293946, 0.02066522, 0.003200741, 0.9997761)
+bones/37/rotation = Quaternion(-0.0016978311, 0.01439934, -0.27208605, 0.9621637)
+bones/39/rotation = Quaternion(-0.0036014204, 0.00070670154, -0.07400943, 0.99725085)
+bones/40/rotation = Quaternion(-2.8684735e-07, -1.5962578e-06, 0.0031254287, 0.9999951)
+bones/41/rotation = Quaternion(1.3457613e-07, 2.067593e-06, -0.0015432256, 0.99999887)
+bones/43/rotation = Quaternion(-0.0035721045, 0.0011325532, -0.07555865, 0.9971344)
+bones/44/rotation = Quaternion(4.6938663e-07, -0.0001457768, 0.004784858, 0.9999886)
+bones/45/rotation = Quaternion(7.59028e-08, 2.5212878e-05, 0.0004331349, 0.99999994)
+bones/47/rotation = Quaternion(-0.0032592888, 0.005527298, -0.07416114, 0.9972257)
+bones/48/rotation = Quaternion(5.7369476e-07, -0.00020469475, 0.001718062, 0.99999857)
+bones/49/rotation = Quaternion(7.8231096e-07, 0.00018376643, 0.002487652, 0.9999969)
+bones/51/rotation = Quaternion(-0.0029301336, 0.010221389, -0.07450636, 0.99716383)
+bones/52/rotation = Quaternion(7.152559e-07, -0.00021450115, 0.0020491818, 0.999998)
+bones/53/rotation = Quaternion(1.14319846e-07, 1.0346453e-07, 1.465496e-14, 1)
+bones/55/rotation = Quaternion(0.0012277744, 0.021440567, 0.9994831, -0.023924911)
+bones/56/rotation = Quaternion(-0.08461117, 0.004014922, -0.053151775, 0.99498737)
+bones/57/rotation = Quaternion(0.50032234, 0.11690221, -0.03415832, 0.8572309)
+bones/58/rotation = Quaternion(0.3204284, -0.028835254, 0.006154483, 0.9468138)
+bones/60/rotation = Quaternion(-0.001047031, 0.019366156, 0.9995254, 0.023931487)
+bones/61/rotation = Quaternion(-0.08072536, -0.0037891662, 0.05317355, 0.9953099)
+bones/62/rotation = Quaternion(0.49771908, -0.118048586, 0.034137785, 0.858589)
+bones/63/rotation = Quaternion(0.3179984, 0.06588863, -0.022923553, 0.9455211)
+
+[node name="material" parent="Mesh/Skeleton3D" index="0" unique_id=1586171036]
+surface_material_override/0 = ExtResource("2_0mcei")
+
+[node name="AnimationPlayer" parent="Mesh" index="1" unique_id=552191837]
+libraries/Attack = ExtResource("3_s2rs4")
+libraries/Dead = ExtResource("4_cbji3")
+libraries/Walking = ExtResource("5_es1qa")
+libraries/idle = ExtResource("6_h6e6v")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1214328901]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0.021262119, 0.4926, 0.02244669)
+shape = SubResource("CapsuleShape3D_jlss8")
+
+[editable path="Mesh"]

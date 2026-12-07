@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://qn24pp0o0ohj"]
+
+[ext_resource type="Texture2D" uid="uid://d0fg5vrlw2421" path="res://mesh_skeleton/Goblino.jpeg" id="1_hfosh"]
+
+[resource]
+albedo_texture = ExtResource("1_hfosh")
